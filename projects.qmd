@@ -1,0 +1,14 @@
+---
+title: "Projects"
+---
+
+### Should we ship the email campaign?
+*Experimentation and uplift modeling, Python*
+
+Randomized email test on 64,000 customers: power and MDE, lift with CIs,
+T/X-learner uplift models and Qini curves, and a one-page ship decision.
+**Result:** ship the men's email to everyone; targeting adds no reliable profit.
+
+[Decision memo](https://yjeffrey77.github.io/email-campaign-project/memo.html) ·
+[Technical report](https://yjeffrey77.github.io/email-campaign-project/report.html) ·
+[Code](https://github.com/yjeffrey77/email-campaign-project)
