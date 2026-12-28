@@ -1,5 +1,5 @@
 ---
-title: "Test your pipeline on fake data first"
+title: "Hack #1: Test your pipeline on fake data first"
 description: "How to share and check code when the real data can't leave your computer."
 order: 1
 ---

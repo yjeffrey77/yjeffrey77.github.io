@@ -1,5 +1,5 @@
 ---
-title: "Never type a number into a report"
+title: "Hack #2: Never type a number into a report"
 description: "Let the report read its own results, so the text can't disagree with the table."
 order: 2
 ---
