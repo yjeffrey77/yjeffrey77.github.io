@@ -1,23 +1,170 @@
 [
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "visuals.html",
+    "href": "visuals.html",
+    "title": "Visuals",
     "section": "",
-    "text": "Should we ship the email campaign?\nExperimentation and uplift modeling, Python\nRandomized email test on 64,000 customers: power and MDE, lift with CIs, T/X-learner uplift models and Qini curves, and a one-page ship decision. Result: ship the men’s email to everyone; targeting adds no reliable profit.\nDecision memo · Technical report · Code"
+    "text": "Pick a California school and see it next to the 20 most like it. Green dots are schools that have stayed lower for three years, which makes them good ones to call. You can change what “similar” means.\nOpen the explorer · Code"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "visuals.html#which-schools-should-we-learn-from",
+    "href": "visuals.html#which-schools-should-we-learn-from",
+    "title": "Visuals",
     "section": "",
-    "text": "About this site"
+    "text": "Pick a California school and see it next to the 20 most like it. Green dots are schools that have stayed lower for three years, which makes them good ones to call. You can change what “similar” means.\nOpen the explorer · Code"
+  },
+  {
+    "objectID": "visuals.html#what-do-community-schools-want-help-with",
+    "href": "visuals.html#what-do-community-schools-want-help-with",
+    "title": "Visuals",
+    "section": "What do community schools want help with?",
+    "text": "What do community schools want help with?\nNearly half want help keeping the work going. This is one chart from a statewide public site I led at the UCLA Center for Community Schooling, which covers 2,495 schools.\nVisit the site · Code"
+  },
+  {
+    "objectID": "visuals.html#is-it-worth-targeting-the-email",
+    "href": "visuals.html#is-it-worth-targeting-the-email",
+    "title": "Visuals",
+    "section": "Is it worth targeting the email?",
+    "text": "Is it worth targeting the email?\nNo. Emailing everyone (orange) earns about as much as the cleverest model, and it is much easier to explain in a meeting.\nCode"
+  },
+  {
+    "objectID": "visuals.html#who-does-each-email-move",
+    "href": "visuals.html#who-does-each-email-move",
+    "title": "Visuals",
+    "section": "Who does each email move?",
+    "text": "Who does each email move?\nThe men’s email works on everybody. The women’s email does very little for customers who have only bought men’s items.\nCode"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Jeffrey Yo",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "I turn messy data about people into answers anyone can use.\nI’m Jeffrey Yo, a data scientist with a Ph.D. from UCLA. I study how people learn, work and decide to stay, and I build the tools that let others explore the answers. I also taught middle school science, so I’m used to a tough audience.\n\nResearch Visuals Hacks\n\n\n\n0%10%20%30%40%50%+\n\nShare of students chronically absent in 8,342 California schools, 2025-26. Each dot is about 25 schools. The orange ones beat similar schools by 5 points or more, three years in a row. Find out which schools they are."
+  },
+  {
+    "objectID": "index.html#research",
+    "href": "index.html#research",
+    "title": "Jeffrey Yo",
+    "section": "Research",
+    "text": "Research\nAll research"
+  },
+  {
+    "objectID": "index.html#visuals",
+    "href": "index.html#visuals",
+    "title": "Jeffrey Yo",
+    "section": "Visuals",
+    "text": "Visuals\nAll visuals"
+  },
+  {
+    "objectID": "index.html#hacks",
+    "href": "index.html#hacks",
+    "title": "Jeffrey Yo",
+    "section": "Hacks",
+    "text": "Hacks\nAll hacks"
+  },
+  {
+    "objectID": "hacks/script-template.html",
+    "href": "hacks/script-template.html",
+    "title": "Start every script the same way",
+    "section": "",
+    "text": "Every script I write has the same skeleton. When I open one from two years ago, I know where everything is before I’ve read a line."
+  },
+  {
+    "objectID": "hacks/script-template.html#why-it-helps",
+    "href": "hacks/script-template.html#why-it-helps",
+    "title": "Start every script the same way",
+    "section": "Why it helps",
+    "text": "Why it helps\n\nThe goal comes first. If I can’t write it in two sentences, the script is doing too much.\nPaths live in one place. When a folder moves, there’s one line to fix. An .Rproj file and relative paths mean no setwd() at all.\nFiles are numbered. 01_get_data, 02_clean, 03_models: the folder explains the order for you.\n“END SCRIPT” is really the end. If it’s missing, so is part of the file."
+  },
+  {
+    "objectID": "hacks/fake-data-first.html",
+    "href": "hacks/fake-data-first.html",
+    "title": "Test your pipeline on fake data first",
+    "section": "",
+    "text": "A lot of my data is confidential, or takes a long download and a user agreement. That makes the code hard to share and slow to test. So I write one extra function that makes fake data with the same column names and the same quirks as the real file.\nEverything after that line is the same for both. Now anyone can run the whole project with one command:"
+  },
+  {
+    "objectID": "hacks/fake-data-first.html#what-makes-it-work",
+    "href": "hacks/fake-data-first.html#what-makes-it-work",
+    "title": "Test your pipeline on fake data first",
+    "section": "What makes it work",
+    "text": "What makes it work\n\nCopy the ugly parts. If the real file says -9: NOT ASCERTAINED for missing values, the fake one should too. Clean fake data only tests that your code works on clean data, which you will never have.\nLeave holes. Blank out about 6% of values at random, so that missing data breaks your code now instead of later.\nSet a seed, so that a failure happens the same way twice.\nLabel it loudly. Fake results look very convincing.\n\nSee the full function in my residential mobility project."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I started out teaching math and science to 130 middle schoolers in Chicago and Gary, Indiana. I kept wondering why some things worked for some students and not others, which is how I ended up with a statistics habit and a Ph.D. from UCLA.\nToday I’m an Associate Project Scientist at the UCLA Center for Community Schooling. I study why teachers stay or leave, evaluate a statewide school program, and build the public data site that goes with it. Before that, I was a research scientist at Curriculum Associates, working with data on more than 870,000 students.\nMuch of my work has been in education, but the questions I like are about people in general. They draw on psychology, sociology (my first degree, from the University of Chicago) and people analytics: what keeps someone in a job, what a group has in common, and what actually changes behavior.\nI’ve also taught a good number of people to code. That includes 120+ UCLA graduate students in R and Git, and adults starting data careers in SQL and Tableau."
+  },
+  {
+    "objectID": "about.html#what-i-work-with",
+    "href": "about.html#what-i-work-with",
+    "title": "About",
+    "section": "What I work with",
+    "text": "What I work with\n\n\nBuilding tools\n\n\nQuarto, Shiny, Observable JavaScript, Tableau. See the Chronic Absence Explorer.\n\n\n\n\nExperiments and causal questions\n\n\nA/B tests, uplift models, propensity score matching, difference-in-differences. See the email experiment.\n\n\n\n\nStatistics\n\n\nMultilevel and longitudinal models, structural equation models, survey weights, missing data. See the residential mobility study.\n\n\n\n\nMachine learning\n\n\nRandom forests, gradient boosting, cross-validation, topic modeling.\n\n\n\n\nCode\n\n\nR, SQL (Snowflake, Redshift), Python, Git. See how I set up every script."
+  },
+  {
+    "objectID": "about.html#say-hello",
+    "href": "about.html#say-hello",
+    "title": "About",
+    "section": "Say hello",
+    "text": "Say hello\nyjeffrey@gmail.com · LinkedIn · GitHub"
+  },
+  {
+    "objectID": "hacks.html",
+    "href": "hacks.html",
+    "title": "Hacks",
+    "section": "",
+    "text": "Test your pipeline on fake data first\n\n\n\n\n\nHow to share and check code when the real data can’t leave your computer.\n\n\n\n\n\n\n\n\n\n\nNever type a number into a report\n\n\n\n\n\nLet the report read its own results, so the text can’t disagree with the table.\n\n\n\n\n\n\n\n\n\n\nStart every script the same way\n\n\n\n\n\nThe template I use for all my R and Python files. Future me is very grateful to past me.\n\n\n\n\n\n\n\n\n\n\nGet the same answer twice, in two languages\n\n\n\n\n\nWhen I rebuild something in a new tool, the old version becomes the answer key.\n\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "hacks/never-retype.html",
+    "href": "hacks/never-retype.html",
+    "title": "Never type a number into a report",
+    "section": "",
+    "text": "The most common mistake in a report is rarely the model. It’s the sentence that still says 7.2 after the table changed to 7.7.\nMy fix is to save every result to a file, then have the report read from it. In Quarto, the sentence itself holds the code:\nChange an assumption, rerun, and every number in the text updates."
+  },
+  {
+    "objectID": "hacks/never-retype.html#one-step-further",
+    "href": "hacks/never-retype.html#one-step-further",
+    "title": "Never type a number into a report",
+    "section": "One step further",
+    "text": "One step further\nThe headline can follow the data too. In my email project, the recommendation comes from a rule:\ndecision = (\"Ship the men's email to all customers.\"\n            if mens_beats_womens and not targeting_pays\n            else \"Review the targeting results before shipping.\")\nIf the results ever flip, the memo stops recommending the wrong thing, even if I’ve forgotten it exists.\nSee the full memo."
+  },
+  {
+    "objectID": "hacks/two-languages.html",
+    "href": "hacks/two-languages.html",
+    "title": "Get the same answer twice, in two languages",
+    "section": "",
+    "text": "I first built my Chronic Absence Explorer in R. Then I rewrote it in JavaScript so it could run in the browser without a server. A rewrite like that is a great way to add quiet mistakes.\nSo before replacing the R version, I made it write an answer key: the 20 matches for every school, plus custom settings for 400 schools picked at random. A short script then asks the new version the same questions.\nIt fails if a single school is out of order."
+  },
+  {
+    "objectID": "hacks/two-languages.html#when-to-use-it",
+    "href": "hacks/two-languages.html#when-to-use-it",
+    "title": "Get the same answer twice, in two languages",
+    "section": "When to use it",
+    "text": "When to use it\n\nMoving a spreadsheet into code: the spreadsheet is the answer key.\nSpeeding up a slow function: keep the slow one for checking.\nTaking over someone else’s analysis: match their numbers first, then improve them.\n\nSee the full check."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Public data, with all the code to rerun them.\n\n\nMatching\n\n\n\nI matched 8,342 California schools to the 20 most like them on size, poverty and student needs. About 1 in 8 had absence rates at least 5 points below their matches in all three years. School size and student needs explained only about a quarter to a third of the differences.\nR, Quarto, Observable JavaScript\nExplore it · Code\n\n\n\n\nExperiment\n\n\n\nA retailer emailed 64,000 customers at random. The men’s email raised visits by 7.7 points and earned about $259 in profit per 1,000 customers. Uplift models looked for customers worth targeting and found no reliable gain, so the recommendation is to send it to everyone.\nPython, A/B testing, uplift modeling\nCode\n\n\n\n\n\nNational data\n\n\n\nI followed 5,320 children from kindergarten to 5th grade in a national study. Each year with a move went with a difference of about 0.015 standard deviations in math and reading, too small to tell apart from zero. Kindergarten math scores predicted far more.\nR, multiple imputation, survey weights, fixed effects; Python for machine learning\nReport · Code"
+  },
+  {
+    "objectID": "research.html#data-projects",
+    "href": "research.html#data-projects",
+    "title": "Research",
+    "section": "",
+    "text": "Public data, with all the code to rerun them.\n\n\nMatching\n\n\n\nI matched 8,342 California schools to the 20 most like them on size, poverty and student needs. About 1 in 8 had absence rates at least 5 points below their matches in all three years. School size and student needs explained only about a quarter to a third of the differences.\nR, Quarto, Observable JavaScript\nExplore it · Code\n\n\n\n\nExperiment\n\n\n\nA retailer emailed 64,000 customers at random. The men’s email raised visits by 7.7 points and earned about $259 in profit per 1,000 customers. Uplift models looked for customers worth targeting and found no reliable gain, so the recommendation is to send it to everyone.\nPython, A/B testing, uplift modeling\nCode\n\n\n\n\n\nNational data\n\n\n\nI followed 5,320 children from kindergarten to 5th grade in a national study. Each year with a move went with a difference of about 0.015 standard deviations in math and reading, too small to tell apart from zero. Kindergarten math scores predicted far more.\nR, multiple imputation, survey weights, fixed effects; Python for machine learning\nReport · Code"
+  },
+  {
+    "objectID": "research.html#reports-and-publications",
+    "href": "research.html#reports-and-publications",
+    "title": "Research",
+    "section": "Reports and publications",
+    "text": "Reports and publications\n\n\nReport\n2025\n\n\nCommunity Teaching: “We Need People Like Ourselves in the Community”\nM. Saunders, J. Yo, E. Grijalva, R. Jimenez, N. Pina. UCLA Center for Community Schooling.\nHow community schools help keep teachers of color, combining district retention records with interviews from 27 teachers.\nRead more\n\n\n\n\nBook chapter\n2025\n\n\nUniversity-assisted community schools: Partnerships that advance community, democracy, and scholarship\nK. H. Quartz, J. Yo, R. Kang. The Cambridge Handbook of School-University Partnerships, pp. 483–500.\nRead more\n\n\n\n\nTechnical reports\n2024–2025\n\n\nDoes a math curriculum raise scores?\nJ. Yo, G. King, M. Serrano. Curriculum Associates, the curriculum’s publisher.\nThree studies comparing schools that used i-Ready Classroom Mathematics with similar schools that didn’t. Students in schools using it scored higher in each.\nOhio · New York · Multiple states\n\n\n\n\nTechnical report\n2024\n\n\nPredicting Algebra Readiness\nJ. Sallman, J. Yo. Curriculum Associates.\nWhere students placed in each area of math was strongly related to their overall math scores two years later.\nRead more\n\n\n\n\nDissertation\n2024\n\n\nBridging the Gap: Teacher-student racial/ethnic matching and STEM among high school students of color\nJ. Yo. University of California, Los Angeles.\nHaving a teacher of the same race or ethnicity did not, by itself, go with higher math or science grades. In interviews, teachers described connecting with students through language, gender, immigration and class as well as race.\nRead it"
   }
 ]

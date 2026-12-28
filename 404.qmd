@@ -1,0 +1,7 @@
+---
+title: "404: page missing"
+---
+
+Probably not at random.
+
+[Go back to the home page](/index.html), where the data are complete.

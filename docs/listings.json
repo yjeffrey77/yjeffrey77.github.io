@@ -1,0 +1,20 @@
+[
+  {
+    "listing": "/index.html",
+    "items": [
+      "/hacks/fake-data-first.html",
+      "/hacks/never-retype.html",
+      "/hacks/script-template.html",
+      "/hacks/two-languages.html"
+    ]
+  },
+  {
+    "listing": "/hacks.html",
+    "items": [
+      "/hacks/fake-data-first.html",
+      "/hacks/never-retype.html",
+      "/hacks/script-template.html",
+      "/hacks/two-languages.html"
+    ]
+  }
+]

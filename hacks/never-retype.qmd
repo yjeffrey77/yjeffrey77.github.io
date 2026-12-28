@@ -1,0 +1,35 @@
+---
+title: "Never type a number into a report"
+description: "Let the report read its own results, so the text can't disagree with the table."
+order: 2
+---
+
+The most common mistake in a report is rarely the model. It's the sentence that still says 7.2 after the table changed to 7.7.
+
+My fix is to save every result to a file, then have the report read from it. In Quarto, the sentence itself holds the code:
+
+````markdown
+```{{python}}
+lift = pd.read_excel("outputs/04-estimate-lift.xlsx", sheet_name="lift")
+visits = lift[(lift["comparison"] == "mens vs control")
+              & (lift["outcome"] == "visit")].iloc[0]
+```
+
+The men's email raised visits by `{python} f"{100 * visits['lift']:.1f}"` points.
+````
+
+Change an assumption, rerun, and every number in the text updates.
+
+## One step further
+
+The headline can follow the data too. In my email project, the recommendation comes from a rule:
+
+```python
+decision = ("Ship the men's email to all customers."
+            if mens_beats_womens and not targeting_pays
+            else "Review the targeting results before shipping.")
+```
+
+If the results ever flip, the memo stops recommending the wrong thing, even if I've forgotten it exists.
+
+[See the full memo](https://github.com/yjeffrey77/email-campaign-project/blob/main/report/memo.qmd).

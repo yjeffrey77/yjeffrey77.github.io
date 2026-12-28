@@ -1,0 +1,53 @@
+---
+title: "Start every script the same way"
+description: "The template I use for all my R and Python files. Future me is very grateful to past me."
+order: 3
+---
+
+Every script I write has the same skeleton. When I open one from two years ago, I know where everything is before I've read a line.
+
+```r
+################################################################################
+##
+## [ PROJ ] < Project name >
+## [ FILE ] < 02_clean.R >
+## [ AUTH ] < Your name >
+## [ INIT ] < 12/24/26 >
+##
+################################################################################
+
+#Goal: One or two sentences on what this file does and what it saves.
+
+################################################################################
+
+## ---------------------------
+## libraries
+## ---------------------------
+
+## ---------------------------
+## directory paths
+## ---------------------------
+
+## ---------------------------
+## helper functions
+## ---------------------------
+
+## ---------------------------
+## load & inspect data
+## ---------------------------
+
+## -----------------------------------------------------------------------------
+## Part 1 - What this part does
+## -----------------------------------------------------------------------------
+
+## -----------------------------------------------------------------------------
+## END SCRIPT
+## -----------------------------------------------------------------------------
+```
+
+## Why it helps
+
+- **The goal comes first.** If I can't write it in two sentences, the script is doing too much.
+- **Paths live in one place.** When a folder moves, there's one line to fix. An `.Rproj` file and relative paths mean no `setwd()` at all.
+- **Files are numbered.** `01_get_data`, `02_clean`, `03_models`: the folder explains the order for you.
+- **"END SCRIPT" is really the end.** If it's missing, so is part of the file.

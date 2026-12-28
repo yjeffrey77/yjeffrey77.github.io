@@ -1,0 +1,34 @@
+---
+title: "Test your pipeline on fake data first"
+description: "How to share and check code when the real data can't leave your computer."
+order: 1
+---
+
+A lot of my data is confidential, or takes a long download and a user agreement. That makes the code hard to share and slow to test. So I write one extra function that makes fake data with **the same column names and the same quirks** as the real file.
+
+```r
+#TRUE = fake data for testing
+use_synthetic <- "--synthetic" %in% commandArgs(trailingOnly = TRUE)
+
+if (use_synthetic) {
+  raw <- make_synthetic_ecls(n = 4000)
+  message("Made a synthetic extract. Results will not be meaningful.")
+} else {
+  raw <- readRDS("data/real_file.rds")
+}
+```
+
+Everything after that line is the same for both. Now anyone can run the whole project with one command:
+
+```bash
+./run_all.sh --synthetic
+```
+
+## What makes it work
+
+- **Copy the ugly parts.** If the real file says `-9: NOT ASCERTAINED` for missing values, the fake one should too. Clean fake data only tests that your code works on clean data, which you will never have.
+- **Leave holes.** Blank out about 6% of values at random, so that missing data breaks your code now instead of later.
+- **Set a seed,** so that a failure happens the same way twice.
+- **Label it loudly.** Fake results look very convincing.
+
+[See the full function](https://github.com/yjeffrey77/ecls-residential-mobility/blob/main/R/make_synthetic.R) in my residential mobility project.

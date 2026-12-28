@@ -1,5 +1,67 @@
 ---
 title: "About"
+subtitle: "Data scientist, recovering middle school teacher."
 ---
 
-About this site
+<!-- To add a photo: save it as images/jeff.jpg and uncomment the next line.
+![](images/jeff.jpg){fig-alt="Jeffrey Yo" width=220 style="float:right; border-radius:6px; margin:0 0 1rem 2rem"}
+-->
+
+I started out teaching math and science to 130 middle schoolers in Chicago and Gary, Indiana. I kept wondering why some things worked for some students and not others, which is how I ended up with a statistics habit and a Ph.D. from UCLA.
+
+Today I'm an Associate Project Scientist at the UCLA Center for Community Schooling. I study why teachers stay or leave, evaluate a statewide school program, and build the public data site that goes with it. Before that, I was a research scientist at Curriculum Associates, working with data on more than 870,000 students.
+
+Much of my work has been in education, but the questions I like are about people in general. They draw on psychology, sociology (my first degree, from the University of Chicago) and people analytics: what keeps someone in a job, what a group has in common, and what actually changes behavior.
+
+I've also taught a good number of people to code. That includes 120+ UCLA graduate students in R and Git, and adults starting data careers in SQL and Tableau.
+
+## What I work with
+
+::::: {.entry}
+::: {.tag}
+Building tools
+:::
+::: {.what}
+Quarto, Shiny, Observable JavaScript, Tableau. *See the [Chronic Absence Explorer](https://yjeffrey77.github.io/chronic-absence-explorer/).*
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+Experiments and causal questions
+:::
+::: {.what}
+A/B tests, uplift models, propensity score matching, difference-in-differences. *See the [email experiment](https://github.com/yjeffrey77/email-campaign-project).*
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+Statistics
+:::
+::: {.what}
+Multilevel and longitudinal models, structural equation models, survey weights, missing data. *See the [residential mobility study](https://yjeffrey77.github.io/ecls-residential-mobility/).*
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+Machine learning
+:::
+::: {.what}
+Random forests, gradient boosting, cross-validation, topic modeling.
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+Code
+:::
+::: {.what}
+R, SQL (Snowflake, Redshift), Python, Git. *See [how I set up every script](hacks/script-template.qmd).*
+:::
+:::::
+
+## Say hello
+
+[yjeffrey@gmail.com](mailto:yjeffrey@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jeffrey-yo77) · [GitHub](https://github.com/yjeffrey77)

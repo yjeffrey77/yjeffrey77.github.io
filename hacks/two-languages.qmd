@@ -1,0 +1,29 @@
+---
+title: "Get the same answer twice, in two languages"
+description: "When I rebuild something in a new tool, the old version becomes the answer key."
+order: 4
+---
+
+I first built my [Chronic Absence Explorer](https://yjeffrey77.github.io/chronic-absence-explorer/) in R. Then I rewrote it in JavaScript so it could run in the browser without a server. A rewrite like that is a great way to add quiet mistakes.
+
+So before replacing the R version, I made it write an answer key: the 20 matches for every school, plus custom settings for 400 schools picked at random. A short script then asks the new version the same questions.
+
+```js
+const near = (a, b) => Math.abs(a - b) < 1e-8;
+
+for (const r of answers) {
+  const found = findMatches(schools, scaled, position.get(r.cds), r.factors, r.area);
+  check("matches", equal(found.map(d => schools[d.row].cds), r.matches));
+  check("distance", found.every((d, k) => near(d.distance, r.distance[k])));
+}
+```
+
+It fails if a single school is out of order.
+
+## When to use it
+
+- Moving a spreadsheet into code: the spreadsheet is the answer key.
+- Speeding up a slow function: keep the slow one for checking.
+- Taking over someone else's analysis: match their numbers first, then improve them.
+
+[See the full check](https://github.com/yjeffrey77/chronic-absence-explorer/blob/main/tests/compare_site.mjs).

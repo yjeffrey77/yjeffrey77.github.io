@@ -1,0 +1,15 @@
+---
+title: "Hacks"
+subtitle: "Small habits that save me time, or save me from myself. Each one takes a few minutes to read and comes from a real project."
+listing:
+  id: all-hacks
+  contents: hacks
+  type: default
+  sort: "order"
+  fields: [title, description]
+  filter-ui: false
+  sort-ui: false
+---
+
+::: {#all-hacks .hack-list}
+:::

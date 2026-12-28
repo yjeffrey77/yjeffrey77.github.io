@@ -1,7 +1,101 @@
 ---
-title: "Jeffrey Yo"
+pagetitle: "Jeffrey Yo, data scientist"
+listing:
+  id: home-hacks
+  contents: hacks
+  type: default
+  sort: "order"
+  max-items: 3
+  fields: [title, description]
+  filter-ui: false
+  sort-ui: false
 ---
 
-This is a Quarto website.
+::::: {.hero}
+:::: {}
+```{=html}
+<div class="headline" role="heading" aria-level="1">I turn messy data about people into answers anyone can use.</div>
+```
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I'm Jeffrey Yo, a data scientist with a Ph.D. from UCLA. I study how people learn, work and decide to stay, and I build the tools that let others explore the answers. I also taught middle school science, so I'm used to a tough audience.
+
+::: {.buttons}
+[Research](research.qmd) [Visuals](visuals.qmd) [Hacks](hacks.qmd)
+:::
+::::
+
+:::: {}
+{{< include _absence-dots.qmd >}}
+
+::: {.chart-note}
+Share of students chronically absent in 8,342 California schools, 2025-26. Each dot is about 25 schools. The [orange ones]{.key} beat similar schools by 5 points or more, three years in a row. [Find out which schools they are](https://yjeffrey77.github.io/chronic-absence-explorer/).
+:::
+::::
+:::::
+
+::: {.section-head}
+## Research
+
+[All research](research.qmd)
+:::
+
+::::: {.entry}
+::: {.tag}
+Experiment
+:::
+::: {.what}
+### [Should we ship the email campaign?](https://github.com/yjeffrey77/email-campaign-project)
+A randomized test on 64,000 customers. The answer: send the men's email to everyone, because fancy targeting adds no reliable profit.
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+National data
+:::
+::: {.what}
+### [Do kids fall behind when their families move?](https://yjeffrey77.github.io/ecls-residential-mobility/)
+In a national sample of 5,320 children, moving had little to no link with 5th-grade math or reading scores once earlier skills and family background were taken into account.
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+Prediction
+:::
+::: {.what}
+### [What predicts algebra readiness?](https://www.curriculumassociates.com/research-and-efficacy/predicting-algebra-readiness)
+Three years of math scores, followed across five groups of students. Every area of math turned out to matter, not only the ones that look like algebra.
+:::
+:::::
+
+::: {.section-head}
+## Visuals
+
+[All visuals](visuals.qmd)
+:::
+
+::::: {.gallery}
+::: {}
+[![](images/chronic-absence.png){fig-alt="Screenshot of the Chronic Absence Explorer showing one school next to 20 similar schools"}](https://yjeffrey77.github.io/chronic-absence-explorer/)
+
+### [Chronic Absence Explorer](https://yjeffrey77.github.io/chronic-absence-explorer/)
+Look up any of 8,342 California schools and find similar ones doing better.
+:::
+
+::: {}
+[![](images/community-schools.png){fig-alt="Bar chart of schools' priorities for technical assistance, led by sustainability at 49 percent"}](https://uclacommschool.github.io/stac-apr-site/)
+
+### [Community Schools Progress Report](https://uclacommschool.github.io/stac-apr-site/)
+A public data site on 2,495 California community schools, used by county offices, districts and principals.
+:::
+:::::
+
+::: {.section-head}
+## Hacks
+
+[All hacks](hacks.qmd)
+:::
+
+::: {#home-hacks .hack-list}
+:::

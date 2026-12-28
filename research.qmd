@@ -1,0 +1,129 @@
+---
+title: "Research"
+aliases: [projects.html]
+subtitle: "Studies and data projects about how people learn, work and decide. Each starts with a question someone would actually ask."
+---
+
+## Data projects
+
+Public data, with all the code to rerun them.
+
+::::: {.entry}
+::: {.tag}
+Matching
+:::
+::: {.what}
+### Which schools like ours have lower absence?
+I matched 8,342 California schools to the 20 most like them on size, poverty and student needs. About 1 in 8 had absence rates at least 5 points below their matches in all three years. School size and student needs explained only about a quarter to a third of the differences.
+
+*R, Quarto, Observable JavaScript*
+
+[Explore it](https://yjeffrey77.github.io/chronic-absence-explorer/) · [Code](https://github.com/yjeffrey77/chronic-absence-explorer)
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+Experiment
+:::
+::: {.what}
+### Should we ship the email campaign?
+A retailer emailed 64,000 customers at random. The men's email raised visits by 7.7 points and earned about $259 in profit per 1,000 customers. Uplift models looked for customers worth targeting and found no reliable gain, so the recommendation is to send it to everyone.
+
+*Python, A/B testing, uplift modeling*
+
+[Code](https://github.com/yjeffrey77/email-campaign-project)
+
+<!-- Once the memo is published, put this in front of the Code link:
+[One-page memo](https://yjeffrey77.github.io/email-campaign-project/memo.html) · -->
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+National data
+:::
+::: {.what}
+### Do kids fall behind when their families move?
+I followed 5,320 children from kindergarten to 5th grade in a national study. Each year with a move went with a difference of about 0.015 standard deviations in math and reading, too small to tell apart from zero. Kindergarten math scores predicted far more.
+
+*R, multiple imputation, survey weights, fixed effects; Python for machine learning*
+
+[Report](https://yjeffrey77.github.io/ecls-residential-mobility/) · [Code](https://github.com/yjeffrey77/ecls-residential-mobility)
+:::
+:::::
+
+## Reports and publications
+
+::::: {.entry}
+::: {.tag}
+Report\
+2025
+:::
+::: {.what}
+### Community Teaching: "We Need People Like Ourselves in the Community"
+[M. Saunders, **J. Yo**, E. Grijalva, R. Jimenez, N. Pina. UCLA Center for Community Schooling.]{.by}
+
+How community schools help keep teachers of color, combining district retention records with interviews from 27 teachers.
+
+[Read more](https://communityschooling.gseis.ucla.edu/communityteaching/)
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+Book chapter\
+2025
+:::
+::: {.what}
+### University-assisted community schools: Partnerships that advance community, democracy, and scholarship
+[K. H. Quartz, **J. Yo**, R. Kang. *The Cambridge Handbook of School-University Partnerships*, pp. 483–500.]{.by}
+
+[Read more](https://communityschooling.gseis.ucla.edu/universities-community-and-democracy-in-action-2/)
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+Technical reports\
+2024–2025
+:::
+::: {.what}
+### Does a math curriculum raise scores?
+[**J. Yo**, G. King, M. Serrano. Curriculum Associates, the curriculum's publisher.]{.by}
+
+Three studies comparing schools that used i-Ready Classroom Mathematics with similar schools that didn't. Students in schools using it scored higher in each.
+
+[Ohio](https://www.curriculumassociates.com/research-and-efficacy/ircl-efficacy-ohio) · [New York](https://www.curriculumassociates.com/research-and-efficacy/ircl-efficacy-for-new-york-state) · [Multiple states](https://www.curriculumassociates.com/research-and-efficacy/ircl-efficacy-multi-state)
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+Technical report\
+2024
+:::
+::: {.what}
+### Predicting Algebra Readiness
+[J. Sallman, **J. Yo**. Curriculum Associates.]{.by}
+
+Where students placed in each area of math was strongly related to their overall math scores two years later.
+
+[Read more](https://www.curriculumassociates.com/research-and-efficacy/predicting-algebra-readiness)
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+Dissertation\
+2024
+:::
+::: {.what}
+### Bridging the Gap: Teacher-student racial/ethnic matching and STEM among high school students of color
+[**J. Yo**. University of California, Los Angeles.]{.by}
+
+Having a teacher of the same race or ethnicity did not, by itself, go with higher math or science grades. In interviews, teachers described connecting with students through language, gender, immigration and class as well as race.
+
+[Read it](https://escholarship.org/uc/item/4qf1d5fn)
+:::
+:::::

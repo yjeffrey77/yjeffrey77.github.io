@@ -1,22 +1,47 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "hacks/*.qmd"
+    - "!README.md"
+  resources:
+    - fonts/
+    - .nojekyll
 
 website:
   title: "Jeffrey Yo"
+  site-url: https://yjeffrey77.github.io
+  description: "Data scientist. I turn messy data about people into answers anyone can use."
+  open-graph: true
+  search: false
   navbar:
+    background: white
+    foreground: "#14161f"
     left:
-      - href: index.qmd
-        text: Home
-      - href: projects.qmd
-        text: Projects
+      - href: research.qmd
+        text: Research
+      - href: visuals.qmd
+        text: Visuals
+      - href: hacks.qmd
+        text: Hacks
       - href: about.qmd
         text: About
     right:
       - icon: github
         href: https://github.com/yjeffrey77
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/jeffrey-yo77
+        aria-label: LinkedIn
+  page-footer:
+    left: "Jeffrey Yo, Ph.D."
+    right: "Built with Quarto. No data were harmed, though several were recoded."
 
 format:
   html:
-    theme: cosmo
-    css: styles.css
+    theme: [cosmo, styles.scss]
+    page-layout: full
+    toc: false
+    html-math-method: plain
+    anchor-sections: false
