@@ -1,7 +1,7 @@
 ---
 title: "Research"
 aliases: [projects.html]
-subtitle: "Studies and data projects about how people learn, work and decide. Each starts with a question someone would actually ask."
+subtitle: "Studies and data projects about how people learn, work and decide."
 ---
 
 ## Data projects
