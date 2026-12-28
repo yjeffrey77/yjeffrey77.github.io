@@ -1,5 +1,5 @@
 ---
-title: "Hack #3: Get the same answer twice, in two languages"
+title: "Hack #4: Get the same answer twice, in two languages"
 description: "When I rebuild something in a new tool, the old version becomes the answer key."
 order: 4
 ---

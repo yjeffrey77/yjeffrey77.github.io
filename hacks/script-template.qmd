@@ -1,5 +1,5 @@
 ---
-title: "Start every script the same way"
+title: "Hack #3: Start every script the same way"
 description: "The template I use for all my R and Python files. Future me is very grateful to past me."
 order: 3
 ---
