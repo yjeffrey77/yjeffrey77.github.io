@@ -9,7 +9,7 @@ subtitle: "Charts and tools made for people who have a decision to make and abou
 ::: {}
 ## Chronic Absenteeism: Which schools should we learn from?
 
-This dashboard helps school leaders, practitioners, and policymakers put their school’s chronic absenteeism rate in context. Pick a California Public school and see it next to the 20 most like it. Green dots are schools that have stayed lower for three years, which makes them good ones to call. You can change what "similar" means.
+This dashboard helps school leaders, practitioners, and policymakers put their school’s chronic absenteeism rate in context. Pick a California Public school and see it next to the 20 most like it. Orange dots are schools that have stayed lower for three years, which makes them good ones to call. You can change what "similar" means.
 
 [Open the explorer](https://yjeffrey77.github.io/chronic-absence-explorer/) · [Code](https://github.com/yjeffrey77/chronic-absence-explorer)
 :::
