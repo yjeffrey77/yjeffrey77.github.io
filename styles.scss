@@ -1,12 +1,14 @@
 /*-- scss:defaults --*/
-$blue: #2142c7;
-$coral: #e8472a;
+//site colors: change these three lines to try another look
+$main: #263445;   //home page band and links
+$soft: #8fa3ba;   //most of the chart
+$accent: #ff8f5e; //the part to notice
 $ink: #14161f;
 $quiet: #555b6e;
 $rule: #dfe2ea;
-$primary: $blue;
+$primary: $main;
 $body-color: $ink;
-$link-color: $blue;
+$link-color: $main;
 $font-family-sans-serif: "Figtree", "Segoe UI", Arial, sans-serif;
 $headings-font-weight: 750;
 $font-size-root: 17px;
@@ -14,6 +16,8 @@ $navbar-fg: $ink;
 $code-color: $ink;
 
 /*-- scss:rules --*/
+:root { --main: #{$main}; --soft: #{$soft}; --accent: #{$accent}; }
+
 @font-face {
   font-family: "Figtree";
   src: url("/fonts/figtree.woff2") format("woff2");
@@ -34,27 +38,47 @@ main p, main li { max-width: 42em; }
 main section > h2 { margin-top: 2.6rem !important; }
 .visual h2, .section-head h2 { margin-top: 0 !important; }
 main div.sourceCode { margin-bottom: 1.4rem; }
-main a { color: $blue; }
+main a { color: var(--main); }
 .nav-footer .nav-footer-right { flex: 2; }
 .nav-footer { border-top: 1px solid $rule; color: $quiet; }
 
 /* home */
-.hero { background: $blue; color: white; margin: -2.5rem calc(50% - 50vw) 0; padding: 4rem max(1.25rem, calc(50vw - 540px)) 3rem;
+.hero { background: var(--main); color: white; margin: -2.5rem calc(50% - 50vw) 0; padding: 3rem max(1.25rem, calc(50vw - 540px)) 2rem;
   display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 3.5rem; align-items: center; }
 .hero .headline { font-size: clamp(2.3rem, 4.6vw, 3.4rem); font-weight: 800; line-height: 1.06; letter-spacing: -.025em; margin: 0 0 1.25rem; text-wrap: balance; }
 .hero p { font-size: 1.12rem; line-height: 1.5; }
 .hero a { color: white !important; }
 .hero .buttons p { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1.6rem 0 0; }
 .hero .buttons a { border: 1.5px solid white; border-radius: 6px; padding: .55rem 1.1rem; font-weight: 650; font-size: 1rem; text-decoration: none; }
-.hero .buttons a:hover, .hero .buttons a:first-child { background: white; color: $blue !important; }
-.chart-note p { font-size: .95rem; margin: .6rem 0 0; }
-.chart-note .key { color: #ffb8a6; font-weight: 700; }
-svg.dots { width: 100%; height: auto; display: block; }
-svg.dots circle { fill: #a9baff; }
-svg.dots circle.low { fill: #ff8264; }
+.hero .buttons a:hover, .hero .buttons a:focus-visible { background: white; color: var(--main) !important; }
+.slide p { font-size: .95rem; margin: .6rem 0 0; }
+.slide .key { color: var(--accent); font-weight: 700; }
+
+/* charts that take turns: stacked in one spot, so the page never jumps */
+.slides.ready { display: grid; }
+.slides.ready .slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .6s, visibility .6s; }
+.slides.ready .slide.on { opacity: 1; visibility: visible; }
+.slides:not(.ready) .slide:nth-child(n+2) { display: none; }
+.slide-controls { grid-area: 2 / 1; display: flex; align-items: center; gap: .2rem; margin: .6rem 0 0 -.6rem; }
+.slide-controls button { background: none; border: 0; color: white; padding: 0; height: 36px; min-width: 34px; cursor: pointer; }
+.slide-dot::before { content: ""; display: block; width: 12px; height: 12px; margin: auto; border: 2px solid white; border-radius: 50%; }
+.slide-dot[aria-current="true"]::before { background: white; }
+.slide-controls .slide-play { margin-left: .5rem; font-size: .9rem; font-weight: 600; text-decoration: underline; }
+.slide-controls button:focus-visible { outline: 2px solid white; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) { .slides.ready .slide { transition: none; } }
+
+svg.dots { width: 100%; max-width: 400px; height: auto; display: block; }
+svg.dots circle, svg.dots .bar { fill: var(--soft); }
+svg.dots circle.low, svg.dots .bar.low { fill: var(--accent); }
 svg.dots line { stroke: white; stroke-opacity: .6; }
+svg.dots .range { stroke: var(--soft); stroke-width: 3; stroke-opacity: 1; }
+svg.dots .range.low { stroke: var(--accent); }
+svg.dots .zero { stroke-dasharray: 3 3; }
 svg.dots text { fill: white; font-size: 10.5px; text-anchor: middle; }
-svg.dots text:first-of-type { text-anchor: start; }
+svg.dots text:first-of-type, svg.dots .label, svg.dots .value { text-anchor: start; }
+svg.dots text.mid { text-anchor: middle; }
+svg.dots .label { font-size: 11.5px; }
+svg.dots .value { font-weight: 700; }
 .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-top: 3.2rem; border-bottom: 2px solid $ink; }
 .section-head h2 { margin: 0; padding-bottom: .4rem; }
 .section-head p { margin: 0; font-weight: 600; white-space: nowrap; }
@@ -62,7 +86,7 @@ svg.dots text:first-of-type { text-anchor: start; }
 /* a row for each study: tag on the left, details on the right */
 .entry { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0 1.5rem; padding: 1.5rem 0; border-bottom: 1px solid $rule; }
 .entry > .tag { grid-column: 1; }
-.entry > .tag p { margin: .2rem 0 0; font-weight: 700; font-size: .92rem; line-height: 1.3; color: $blue; }
+.entry > .tag p { margin: .2rem 0 0; font-weight: 700; font-size: .92rem; line-height: 1.3; color: var(--main); }
 .entry > .what { grid-column: 2; }
 .entry h3 { margin: 0 0 .4rem; font-size: 1.25rem; line-height: 1.3; }
 .entry p { margin-bottom: .5rem; }

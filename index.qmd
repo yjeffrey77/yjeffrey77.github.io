@@ -1,5 +1,6 @@
 ---
 pagetitle: "Jeffrey Yo, data scientist"
+include-after-body: _slides.html
 listing:
   id: home-hacks
   contents: hacks
@@ -24,11 +25,23 @@ I'm Jeffrey Yo, a data scientist with a Ph.D. from UCLA. I study how people lear
 :::
 ::::
 
-:::: {}
+:::: {.slides}
+::: {.slide}
 {{< include _absence-dots.qmd >}}
 
-::: {.chart-note}
-Share of students chronically absent in 8,342 California schools, 2025-26. Each dot is about 25 schools. The [orange ones]{.key} beat similar schools by 5 points or more, three years in a row. [Find out which schools they are](https://yjeffrey77.github.io/chronic-absence-explorer/).
+**About one school in eight does consistently better.** Share of students chronically absent in 8,342 California schools, 2025-26. Each dot is about 25 schools. The [orange ones]{.key} beat similar schools by 5 points or more, three years in a row. [Find out which schools they are](https://yjeffrey77.github.io/chronic-absence-explorer/)
+:::
+
+::: {.slide}
+{{< include _school-priorities.qmd >}}
+
+**Community schools want to last.** What California community schools most want help with. Nearly half chose [keeping the work going]{.key}. [See the full site](https://uclacommschool.github.io/stac-apr-site/)
+:::
+
+::: {.slide}
+{{< include _moves.qmd >}}
+
+**Moving had little link to math scores.** Difference in 5th-grade math for each year a child moved, in standard deviations, with 95% ranges. All four include zero. [Read the report](https://yjeffrey77.github.io/ecls-residential-mobility/)
 :::
 ::::
 :::::

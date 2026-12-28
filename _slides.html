@@ -1,0 +1,44 @@
+<!-- Makes the charts on the home page take turns. They stop while someone points
+at them, uses the buttons, or has asked their device for less motion. -->
+<script>
+{
+  const SECONDS = 9;
+  const box = document.querySelector(".slides");
+  const slides = [...box.querySelectorAll(".slide")];
+  const names = ["Chronic absence", "Community schools", "Residential moves"];
+  let now = 0, playing = !matchMedia("(prefers-reduced-motion: reduce)").matches, resting = false;
+
+  const controls = document.createElement("div");
+  controls.className = "slide-controls";
+  const dots = slides.map((slide, i) => {
+    const dot = document.createElement("button");
+    dot.type = "button";
+    dot.className = "slide-dot";
+    dot.setAttribute("aria-label", "Show chart: " + (names[i] ?? i + 1));
+    dot.onclick = () => { playing = false; show(i); };
+    return dot;
+  });
+  const play = document.createElement("button");
+  play.type = "button";
+  play.className = "slide-play";
+  play.onclick = () => { playing = !playing; show(now); };
+  controls.append(...dots, play);
+  box.append(controls);
+
+  function show(i) {
+    now = i;
+    slides.forEach((slide, k) => { slide.classList.toggle("on", k === i); slide.inert = k !== i; });
+    dots.forEach((dot, k) => dot.setAttribute("aria-current", k === i));
+    play.textContent = playing ? "Pause" : "Play";
+  }
+  box.addEventListener("mouseenter", () => resting = true);
+  box.addEventListener("mouseleave", () => resting = false);
+  setInterval(() => {
+    const reading = box.querySelector(".slide :focus-visible");
+    if (playing && !resting && !reading && !document.hidden) show((now + 1) % slides.length);
+  }, SECONDS * 1000);
+
+  box.classList.add("ready");
+  show(0);
+}
+</script>
