@@ -105,7 +105,7 @@ Technical report\
 :::
 ::: {.what}
 ### Predicting Algebra Readiness
-[J. Sallman, **J. Yo**. Curriculum Associates.]{.by}
+[**J. Yo**, J. Sallman. Curriculum Associates.]{.by}
 
 Where students placed in each area of math was strongly related to their overall math scores two years later.
 

@@ -5,11 +5,11 @@ subtitle: "Data scientist, recovering middle school teacher."
 
 ![](images/jeff.jpg){.photo fig-alt="Jeffrey Yo smiling outdoors, with trees in the background"}
 
-I started out teaching math and science to 130 middle schoolers in Chicago and Gary, Indiana. I kept wondering why some things worked for some students and not others, which is how I ended up with a statistics habit and a Ph.D. from UCLA.
+I started my career teaching middle school math and science in Chicago and Gary, Indiana. The classroom got me curious about why people respond so differently to the same approach or intervention. I took that question to a Ph.D. at UCLA, and I've been using data to answer explore these types of questions ever since.
 
 Today I'm an Associate Project Scientist at the UCLA Center for Community Schooling. I study why teachers stay or leave, evaluate a statewide school program, and build the public data site that goes with it. Before that, I was a research scientist at Curriculum Associates, working with data on more than 870,000 students.
 
-Much of my work has been in education, but the questions I like are about people in general. They draw on psychology, sociology (my first degree, from the University of Chicago) and people analytics: what keeps someone in a job, what a group has in common, and what actually changes behavior.
+Much of my background has been in education, but the questions I like are about people in general. My work draws on psychology, sociology (my first degree, from the University of Chicago), economics, and people: what keeps someone in a job, what a group has in common, and what actually changes behavior.
 
 I've also taught a good number of people to code. That includes 120+ UCLA graduate students in R and Git, and adults starting data careers in SQL and Tableau.
 

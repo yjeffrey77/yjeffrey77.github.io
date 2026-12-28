@@ -7,9 +7,9 @@ subtitle: "Charts and tools made for people who have a decision to make and abou
 [![](images/chronic-absence.png){fig-alt="The Chronic Absence Explorer: one school's absence rate on a line with 20 similar schools"}](https://yjeffrey77.github.io/chronic-absence-explorer/)
 
 ::: {}
-## Which schools should we learn from?
+## Chronic Absenteeism: Which schools should we learn from?
 
-Pick a California school and see it next to the 20 most like it. Green dots are schools that have stayed lower for three years, which makes them good ones to call. You can change what "similar" means.
+This dashboard helps school leaders, practitioners, and policymakers put their school’s chronic absenteeism rate in context. Pick a California Public school and see it next to the 20 most like it. Green dots are schools that have stayed lower for three years, which makes them good ones to call. You can change what "similar" means.
 
 [Open the explorer](https://yjeffrey77.github.io/chronic-absence-explorer/) · [Code](https://github.com/yjeffrey77/chronic-absence-explorer)
 :::
@@ -27,26 +27,3 @@ Nearly half want help keeping the work going. This is one chart from a statewide
 :::
 ::::
 
-:::: {.visual}
-![](images/email-profit.png){fig-alt="Estimated profit per 1,000 customers for seven emailing rules. Emailing the men's email to everyone earns 488 dollars, about the same as the best targeted rule at 496 dollars"}
-
-::: {}
-## Is it worth targeting the email?
-
-No. Emailing everyone (orange) earns about as much as the cleverest model, and it is much easier to explain in a meeting.
-
-[Code](https://github.com/yjeffrey77/email-campaign-project)
-:::
-::::
-
-:::: {.visual}
-![](images/email-uplift.png){fig-alt="Predicted lift in visit rate by purchase history. The women's email adds 1.6 points for customers who only bought men's items and about 7 points for the others"}
-
-::: {}
-## Who does each email move?
-
-The men's email works on everybody. The women's email does very little for customers who have only bought men's items.
-
-[Code](https://github.com/yjeffrey77/email-campaign-project)
-:::
-::::
