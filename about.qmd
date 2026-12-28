@@ -3,9 +3,7 @@ title: "About"
 subtitle: "Data scientist, recovering middle school teacher."
 ---
 
-<!-- To add a photo: save it as images/jeff.jpg and uncomment the next line.
-![](images/jeff.jpg){fig-alt="Jeffrey Yo" width=220 style="float:right; border-radius:6px; margin:0 0 1rem 2rem"}
--->
+![](images/jeff.jpg){.photo fig-alt="Jeffrey Yo smiling outdoors, with trees in the background"}
 
 I started out teaching math and science to 130 middle schoolers in Chicago and Gary, Indiana. I kept wondering why some things worked for some students and not others, which is how I ended up with a statistics habit and a Ph.D. from UCLA.
 

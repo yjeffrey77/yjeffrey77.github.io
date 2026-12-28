@@ -69,6 +69,11 @@ svg.dots text:first-of-type { text-anchor: start; }
 .entry .by { color: $quiet; }
 .entry p:last-child { margin-bottom: 0; }
 
+/* photo on the About page */
+img.photo { float: right; width: 280px; border-radius: 6px; margin: .3rem 0 1.5rem 2.5rem; }
+/* on wide screens it sits beside the text instead of inside it */
+@media (min-width: 1150px) { img.photo { margin-right: -340px; } }
+
 /* visuals */
 .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; margin-top: 1.6rem; }
 .gallery img { width: 100%; height: 250px; object-fit: contain; border: 1px solid $rule; border-radius: 6px; background: white; padding: 10px; }
@@ -89,6 +94,7 @@ body.hack main { max-width: 46rem; }
 .quarto-listing-default .listing-title a { color: $ink; }
 
 @media (max-width: 800px) {
+  img.photo { float: none; display: block; width: 220px; margin: 0 0 1.5rem; }
   .hero { grid-template-columns: minmax(0, 1fr); padding-top: 2.6rem; gap: 2rem; }
   .gallery, .visual { grid-template-columns: minmax(0, 1fr); }
   .visual { gap: .8rem; }
