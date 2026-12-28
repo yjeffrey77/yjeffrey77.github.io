@@ -33,9 +33,7 @@ A retailer emailed 64,000 customers at random. The men's email raised visits by 
 *Python, A/B testing, uplift modeling*
 
 [Code](https://github.com/yjeffrey77/email-campaign-project)
-
-<!-- Once the memo is published, put this in front of the Code link:
-[One-page memo](https://yjeffrey77.github.io/email-campaign-project/memo.html) · -->
+[One-page memo](https://yjeffrey77.github.io/email-campaign-project/memo.html) · 
 :::
 :::::
 
