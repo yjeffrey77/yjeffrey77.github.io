@@ -7,11 +7,11 @@
     "text": "This dashboard helps school leaders, practitioners, and policymakers put their school’s chronic absenteeism rate in context. Pick a California Public school and see it next to the 20 most like it. Green dots are schools that have stayed lower for three years, which makes them good ones to call. You can change what “similar” means.\nOpen the explorer · Code"
   },
   {
-    "objectID": "visuals.html#which-schools-should-we-learn-from",
-    "href": "visuals.html#which-schools-should-we-learn-from",
+    "objectID": "visuals.html#chronic-absenteeism-which-schools-should-we-learn-from",
+    "href": "visuals.html#chronic-absenteeism-which-schools-should-we-learn-from",
     "title": "Visuals",
     "section": "",
-    "text": "Pick a California school and see it next to the 20 most like it. Green dots are schools that have stayed lower for three years, which makes them good ones to call. You can change what “similar” means.\nOpen the explorer · Code"
+    "text": "This dashboard helps school leaders, practitioners, and policymakers put their school’s chronic absenteeism rate in context. Pick a California Public school and see it next to the 20 most like it. Green dots are schools that have stayed lower for three years, which makes them good ones to call. You can change what “similar” means.\nOpen the explorer · Code"
   },
   {
     "objectID": "visuals.html#what-do-community-schools-want-help-with",
@@ -21,25 +21,11 @@
     "text": "What do community schools want help with?\nNearly half want help keeping the work going. This is one chart from a statewide public site I led at the UCLA Center for Community Schooling, which covers 2,495 schools.\nVisit the site · Code"
   },
   {
-    "objectID": "visuals.html#is-it-worth-targeting-the-email",
-    "href": "visuals.html#is-it-worth-targeting-the-email",
-    "title": "Visuals",
-    "section": "Is it worth targeting the email?",
-    "text": "Is it worth targeting the email?\nNo. Emailing everyone (orange) earns about as much as the cleverest model, and it is much easier to explain in a meeting.\nCode"
-  },
-  {
-    "objectID": "visuals.html#who-does-each-email-move",
-    "href": "visuals.html#who-does-each-email-move",
-    "title": "Visuals",
-    "section": "Who does each email move?",
-    "text": "Who does each email move?\nThe men’s email works on everybody. The women’s email does very little for customers who have only bought men’s items.\nCode"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Jeffrey Yo",
     "section": "",
-    "text": "I turn messy data about people into answers anyone can use.\nI’m Jeffrey Yo, a data scientist with a Ph.D. from UCLA. I study how people learn, work and decide to stay, and I build the tools that let others explore the answers. I also taught middle school science, so I’m used to a tough audience.\n\nResearch Visuals Hacks\n\n\n\n0%10%20%30%40%50%+\n\nShare of students chronically absent in 8,342 California schools, 2025-26. Each dot is about 25 schools. The orange ones beat similar schools by 5 points or more, three years in a row. Find out which schools they are."
+    "text": "I turn messy data about people into answers anyone can use.\nI’m Jeffrey Yo, a data scientist with a Ph.D. from UCLA. I study how people learn, work and decide to stay, and I build the tools that let others explore the answers. I also taught middle school science, so I’m used to a tough audience.\n\nResearch Visuals Hacks\n\n\n\n\n0%10%20%30%40%50%+\nAbout one school in eight does consistently better. Share of students chronically absent in 8,342 California schools, 2025-26. Each dot is about 25 schools. The orange ones beat similar schools by 5 points or more, three years in a row. Find out which schools they are\n\n\nKeeping the work going49%Family and community engagement40%Tracking progress and collecting data32%Community-based learning31%Partnerships and coordination29%Integrated student supports25%\nCommunity schools want to last. What California community schools most want help with. Nearly half chose keeping the work going. See the full site\n\n\nAll childrenNever low-incomeSometimes low-incomeAlways low-incomelower scoresno differencehigher scores\nMoving had little link to math scores. Difference in 5th-grade math for each year a child moved, in standard deviations, with 95% ranges. All four include zero. Read the report"
   },
   {
     "objectID": "index.html#research",
@@ -95,7 +81,7 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "I started my career teaching middle school math and science in Chicago and Gary, Indiana. The classroom got me curious about why people respond so differently to the same approach or intervention. I took that question to a Ph.D. at UCLA, and I’ve been using data to answer explore these types of questions ever since.\nToday I’m an Associate Project Scientist at the UCLA Center for Community Schooling. I study why teachers stay or leave, evaluate a statewide school program, and build the public data site that goes with it. Before that, I was a research scientist at Curriculum Associates, working with data on more than 870,000 students.\nMuch of my background has been in education, but the questions I like are about people in general. My work draws on psychology, sociology (my first degree, from the University of Chicago), economics, and people: what keeps someone in a job, what a group has in common, and what actually changes behavior.\nI’ve also taught a good number of people to code. That includes 120+ UCLA graduate students in R and Git, and adults starting data careers in SQL and Tableau."
+    "text": "I started my career teaching middle school math and science in Chicago and Gary, Indiana. The classroom got me curious about why people respond so differently to the same approach or intervention. I took that question to a Ph.D. at UCLA, and I’ve been using data to explore these types of questions ever since.\nToday I’m an Associate Project Scientist at the UCLA Center for Community Schooling. I study why teachers stay or leave, evaluate a statewide school program, and build the public data site that goes with it. Before that, I was a research scientist at Curriculum Associates, working with data on more than 870,000 students.\nMuch of my background has been in education, but the questions I like are about people in general. My work draws on psychology, sociology (my first degree, from the University of Chicago), economics, and people analytics: what keeps someone in a job, what a group has in common, and what actually changes behavior.\nI’ve also taught a good number of people to code. That includes 120+ UCLA graduate students in R and Git, and adults starting data careers in SQL and Tableau."
   },
   {
     "objectID": "about.html#what-i-work-with",
@@ -166,12 +152,5 @@
     "title": "Research",
     "section": "Reports and publications",
     "text": "Reports and publications\n\n\nReport\n2025\n\n\nCommunity Teaching: “We Need People Like Ourselves in the Community”\nM. Saunders, J. Yo, E. Grijalva, R. Jimenez, N. Pina. UCLA Center for Community Schooling.\nHow community schools help keep teachers of color, combining district retention records with interviews from 27 teachers.\nRead more\n\n\n\n\nBook chapter\n2025\n\n\nUniversity-assisted community schools: Partnerships that advance community, democracy, and scholarship\nK. H. Quartz, J. Yo, R. Kang. The Cambridge Handbook of School-University Partnerships, pp. 483–500.\nRead more\n\n\n\n\nTechnical reports\n2024–2025\n\n\nDoes a math curriculum raise scores?\nJ. Yo, G. King, M. Serrano. Curriculum Associates, the curriculum’s publisher.\nThree studies comparing schools that used i-Ready Classroom Mathematics with similar schools that didn’t. Students in schools using it scored higher in each.\nOhio · New York · Multiple states\n\n\n\n\nTechnical report\n2024\n\n\nPredicting Algebra Readiness\nJ. Yo, J. Sallman. Curriculum Associates.\nWhere students placed in each area of math was strongly related to their overall math scores two years later.\nRead more\n\n\n\n\nDissertation\n2024\n\n\nBridging the Gap: Teacher-student racial/ethnic matching and STEM among high school students of color\nJ. Yo. University of California, Los Angeles.\nHaving a teacher of the same race or ethnicity did not, by itself, go with higher math or science grades. In interviews, teachers described connecting with students through language, gender, immigration and class as well as race.\nRead it"
-  },
-  {
-    "objectID": "visuals.html#chronic-absenteeism-which-schools-should-we-learn-from",
-    "href": "visuals.html#chronic-absenteeism-which-schools-should-we-learn-from",
-    "title": "Visuals",
-    "section": "",
-    "text": "This dashboard helps school leaders, practitioners, and policymakers put their school’s chronic absenteeism rate in context. Pick a California Public school and see it next to the 20 most like it. Green dots are schools that have stayed lower for three years, which makes them good ones to call. You can change what “similar” means.\nOpen the explorer · Code"
   }
 ]
