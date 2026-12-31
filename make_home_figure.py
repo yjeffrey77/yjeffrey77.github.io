@@ -56,10 +56,12 @@ def save_chart(name, svg):
 schools = read_csv(data_url)
 print(len(schools), "schools")
 
-#math results for the number of years with a move, from the imputed data
+#math results for the number of years with a move, from the imputed data and the
+#models with all covariates
 moves = [row for row in read_csv(moves_url)
          if row["term"] == "cum_moves" and row["mobility"] == "cumulative"
-         and row["outcome"] == "math" and row["method"] == "Multiple imputation"]
+         and row["outcome"] == "math" and row["method"] == "Multiple imputation"
+         and row["step"] == "+ All covariates"]
 print(len(moves), "groups in the moves chart")
 
 # %% Part 1 - Absence chart: count schools

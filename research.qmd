@@ -32,8 +32,7 @@ A retailer emailed 64,000 customers at random. The men's email raised visits by 
 
 *Python, A/B testing, uplift modeling*
 
-[Code](https://github.com/yjeffrey77/email-campaign-project)
-[One-page memo](https://yjeffrey77.github.io/email-campaign-project/memo.html) · 
+[One-page memo](https://yjeffrey77.github.io/email-campaign-project/memo.html) · [Full report](https://yjeffrey77.github.io/email-campaign-project/report.html) · [Code](https://github.com/yjeffrey77/email-campaign-project)
 :::
 :::::
 
@@ -43,11 +42,25 @@ National data
 :::
 ::: {.what}
 ### Do kids fall behind when their families move?
-I followed 5,320 children from kindergarten to 5th grade in a national study. Each year with a move went with a difference of about 0.015 standard deviations in math and reading, too small to tell apart from zero. Kindergarten math scores predicted far more.
+I followed 5,320 children from kindergarten to 5th grade in a national study. Each year with a move went with scores 0.016 standard deviations lower in math and 0.014 lower in reading, too small to tell apart from zero. Kindergarten math scores predicted far more.
 
 *R, multiple imputation, survey weights, fixed effects; Python for machine learning*
 
-[Report](https://yjeffrey77.github.io/ecls-residential-mobility/) · [Code](https://github.com/yjeffrey77/ecls-residential-mobility)
+[Summary](https://yjeffrey77.github.io/ecls-residential-mobility/summary.html) · [Full report](https://yjeffrey77.github.io/ecls-residential-mobility/) · [Code](https://github.com/yjeffrey77/ecls-residential-mobility)
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+National data
+:::
+::: {.what}
+### Do same-race teachers matter for high school STEM grades?
+I used national longitudinal data to follow 3,639 Asian, Black and Hispanic students from 9th grade through high school. Those with a same-race math or science teacher had slightly lower grades in that subject, by about 0.2 GPA points, but neither teacher nor student factors explained why. The public data don't identify schools, so this doesn't show that the teachers caused the difference.
+
+*R, structural equation modeling, survey weights*
+
+[Summary](https://yjeffrey77.github.io/teacher-match-sem/summary.html) · [Full report](https://yjeffrey77.github.io/teacher-match-sem/) · [Code](https://github.com/yjeffrey77/teacher-match-sem)
 :::
 :::::
 

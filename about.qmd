@@ -29,7 +29,7 @@ Quarto, Shiny, Observable JavaScript, Tableau. *See the [Chronic Absence Explore
 Experiments and causal questions
 :::
 ::: {.what}
-A/B tests, uplift models, propensity score matching, difference-in-differences. *See the [email experiment](https://github.com/yjeffrey77/email-campaign-project).*
+A/B tests, uplift models, propensity score matching, difference-in-differences. *See the [email experiment](https://yjeffrey77.github.io/email-campaign-project/).*
 :::
 :::::
 
@@ -38,7 +38,7 @@ A/B tests, uplift models, propensity score matching, difference-in-differences. 
 Statistics
 :::
 ::: {.what}
-Multilevel and longitudinal models, structural equation models, survey weights, missing data. *See the [residential mobility study](https://yjeffrey77.github.io/ecls-residential-mobility/).*
+Multilevel and longitudinal models, structural equation models, survey weights, missing data. *See the [residential mobility study](https://yjeffrey77.github.io/ecls-residential-mobility/) and the [same-race teacher study](https://yjeffrey77.github.io/teacher-match-sem/).*
 :::
 :::::
 

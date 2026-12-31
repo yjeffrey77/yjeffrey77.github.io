@@ -41,7 +41,7 @@ I'm Jeffrey Yo, a data scientist with a Ph.D. from UCLA. I study how people lear
 ::: {.slide}
 {{< include _moves.qmd >}}
 
-**Moving had little link to math scores.** Difference in 5th-grade math for each year a child moved, in standard deviations, with 95% ranges. All four include zero. [Read the report](https://yjeffrey77.github.io/ecls-residential-mobility/)
+**Moving had little link to math scores.** Difference in 5th-grade math for each year a child moved, in standard deviations, with 95% ranges. All four include zero. [Read the summary](https://yjeffrey77.github.io/ecls-residential-mobility/summary.html)
 :::
 ::::
 :::::
@@ -57,7 +57,7 @@ I'm Jeffrey Yo, a data scientist with a Ph.D. from UCLA. I study how people lear
 Experiment
 :::
 ::: {.what}
-### [Should we ship the email campaign?](https://github.com/yjeffrey77/email-campaign-project)
+### [Should we ship the email campaign?](https://yjeffrey77.github.io/email-campaign-project/)
 A randomized test on 64,000 customers. The answer: send the men's email to everyone, because fancy targeting adds no reliable profit.
 :::
 :::::
@@ -67,8 +67,18 @@ A randomized test on 64,000 customers. The answer: send the men's email to every
 National data
 :::
 ::: {.what}
-### [Do kids fall behind when their families move?](https://yjeffrey77.github.io/ecls-residential-mobility/)
+### [Do kids fall behind when their families move?](https://yjeffrey77.github.io/ecls-residential-mobility/summary.html)
 In a national sample of 5,320 children, moving had little to no link with 5th-grade math or reading scores once earlier skills and family background were taken into account.
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+National data
+:::
+::: {.what}
+### [Do same-race teachers matter for high school STEM grades?](https://yjeffrey77.github.io/teacher-match-sem/summary.html)
+Among 3,639 Asian, Black and Hispanic students, having a same-race math or science teacher in 9th grade did not go with better grades in that subject.
 :::
 :::::
 
