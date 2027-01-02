@@ -1,5 +1,5 @@
 ---
-pagetitle: "Jeffrey Yo, data scientist"
+pagetitle: "Home"
 include-after-body: _slides.html
 listing:
   id: home-hacks
