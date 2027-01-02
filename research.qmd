@@ -18,21 +18,7 @@ I matched 8,342 California schools to the 20 most like them on size, poverty and
 
 *R, Quarto, Observable JavaScript*
 
-[Explore it](https://yjeffrey77.github.io/chronic-absence-explorer/) · [Code](https://github.com/yjeffrey77/chronic-absence-explorer)
-:::
-:::::
-
-::::: {.entry}
-::: {.tag}
-Experiment
-:::
-::: {.what}
-### Should we ship the email campaign?
-A retailer emailed 64,000 customers at random. The men's email raised visits by 7.7 points and earned about $259 in profit per 1,000 customers. Uplift models looked for customers worth targeting and found no reliable gain, so the recommendation is to send it to everyone.
-
-*Python, A/B testing, uplift modeling*
-
-[One-page memo](https://yjeffrey77.github.io/email-campaign-project/memo.html) · [Full report](https://yjeffrey77.github.io/email-campaign-project/report.html) · [Code](https://github.com/yjeffrey77/email-campaign-project)
+[Explore it](https://yjeffrey77.github.io/chronic-absence-explorer/){target="_blank"} · [Code](https://github.com/yjeffrey77/chronic-absence-explorer){target="_blank"}
 :::
 :::::
 
@@ -46,7 +32,7 @@ I followed 5,320 children from kindergarten to 5th grade in a national study. Ea
 
 *R, multiple imputation, survey weights, fixed effects; Python for machine learning*
 
-[Summary](https://yjeffrey77.github.io/ecls-residential-mobility/summary.html) · [Full report](https://yjeffrey77.github.io/ecls-residential-mobility/) · [Code](https://github.com/yjeffrey77/ecls-residential-mobility)
+[Summary](https://yjeffrey77.github.io/ecls-residential-mobility/summary.html){target="_blank"} · [Full report](https://yjeffrey77.github.io/ecls-residential-mobility/){target="_blank"} · [Code](https://github.com/yjeffrey77/ecls-residential-mobility){target="_blank"}
 :::
 :::::
 
@@ -60,7 +46,21 @@ I used national longitudinal data to follow 3,639 Asian, Black and Hispanic stud
 
 *R, structural equation modeling, survey weights*
 
-[Summary](https://yjeffrey77.github.io/teacher-match-sem/summary.html) · [Full report](https://yjeffrey77.github.io/teacher-match-sem/) · [Code](https://github.com/yjeffrey77/teacher-match-sem)
+[Summary](https://yjeffrey77.github.io/teacher-match-sem/summary.html){target="_blank"} · [Full report](https://yjeffrey77.github.io/teacher-match-sem/){target="_blank"} · [Code](https://github.com/yjeffrey77/teacher-match-sem){target="_blank"}
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+Experiment
+:::
+::: {.what}
+### Should we ship the email campaign?
+A retailer emailed 64,000 customers at random. The men's email raised visits by 7.7 points and earned about $259 in profit per 1,000 customers. Uplift models looked for customers worth targeting and found no reliable gain, so the recommendation is to send it to everyone.
+
+*Python, A/B testing, uplift modeling*
+
+[One-page memo](https://yjeffrey77.github.io/email-campaign-project/memo.html){target="_blank"} · [Full report](https://yjeffrey77.github.io/email-campaign-project/report.html){target="_blank"} · [Code](https://github.com/yjeffrey77/email-campaign-project){target="_blank"}
 :::
 :::::
 
@@ -77,7 +77,7 @@ Report\
 
 How community schools help keep teachers of color, combining district retention records with interviews from 27 teachers.
 
-[Read more](https://communityschooling.gseis.ucla.edu/communityteaching/)
+[Read more](https://communityschooling.gseis.ucla.edu/communityteaching/){target="_blank"}
 :::
 :::::
 
@@ -90,7 +90,7 @@ Book chapter\
 ### University-assisted community schools: Partnerships that advance community, democracy, and scholarship
 [K. H. Quartz, **J. Yo**, R. Kang. *The Cambridge Handbook of School-University Partnerships*, pp. 483–500.]{.by}
 
-[Read more](https://communityschooling.gseis.ucla.edu/universities-community-and-democracy-in-action-2/)
+[Read more](https://communityschooling.gseis.ucla.edu/universities-community-and-democracy-in-action-2/){target="_blank"}
 :::
 :::::
 
@@ -103,9 +103,9 @@ Technical reports\
 ### Does a math curriculum raise scores?
 [**J. Yo**, G. King, M. Serrano. Curriculum Associates, the curriculum's publisher.]{.by}
 
-Three studies comparing schools that used i-Ready Classroom Mathematics with similar schools that didn't. Students in schools using it scored higher in each.
+Five studies comparing schools that used i-Ready Classroom Mathematics with similar schools that didn't.
 
-[Ohio](https://www.curriculumassociates.com/research-and-efficacy/ircl-efficacy-ohio) · [New York](https://www.curriculumassociates.com/research-and-efficacy/ircl-efficacy-for-new-york-state) · [Multiple states](https://www.curriculumassociates.com/research-and-efficacy/ircl-efficacy-multi-state)
+[California](https://cdn.bfldr.com/LS6J0F7/at/p7jbfnqc992gkz9q4zqgsct6/california-ircl-efficacy-research-one-page.pdf){target="_blank"} · [Kansas](https://cdn.bfldr.com/LS6J0F7/at/7p3fwhgqqc49sqqjbtnk5f/kansas-ircl-efficacy-research-one-page.pdf){target="_blank"} · [New York](https://cdn.bfldr.com/LS6J0F7/at/gmgv7pmhbfq6k5cnsvrsnt/new-york-ircl-efficacy-research-one-page.pdf){target="_blank"} · Ohio ([Full Report](https://cdn.bfldr.com/LS6J0F7/at/v373nmsrmxg2nnvfn5k65gz/ohio-grade-3-5-rcl-state-efficacy-study-technical-report.pdf){target="_blank"} | [Summary](https://cdn.bfldr.com/LS6J0F7/at/994m9msxrqh7jm4sbb8rf5nj/ircl-ohio-3-5-state-efficacy-study-summary.pdf){target="_blank"}) · [Multiple states](https://cdn.bfldr.com/LS6J0F7/at/865rbtpnw62p5c4zq8sfh5vm/ircl-multi-state-efficacy-study-technical-report.pdf){target="_blank"}
 :::
 :::::
 
@@ -120,7 +120,7 @@ Technical report\
 
 Where students placed in each area of math was strongly related to their overall math scores two years later.
 
-[Read more](https://www.curriculumassociates.com/research-and-efficacy/predicting-algebra-readiness)
+[Summary](https://cdn.bfldr.com/LS6J0F7/at/vpv2t36psnmhktxgx576vgk/2225717-Curriculum-Associates-Predicting-Algebra-Readiness-Summary.pdf){target="_blank"} · [Full report](https://cdn.bfldr.com/LS6J0F7/at/btk85c7kcpgsm39b5gfgh34/Predicting_Algebra_Readiness_Technical_Report.pdf){target="_blank"}
 :::
 :::::
 
@@ -135,6 +135,6 @@ Dissertation\
 
 Having a teacher of the same race or ethnicity did not, by itself, go with higher math or science grades. In interviews, teachers described connecting with students through language, gender, immigration and class as well as race.
 
-[Read it](https://escholarship.org/uc/item/4qf1d5fn)
+[Read it](https://escholarship.org/uc/item/4qf1d5fn){target="_blank"}
 :::
 :::::
