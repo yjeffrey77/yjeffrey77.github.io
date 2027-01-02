@@ -54,16 +54,6 @@ I'm Jeffrey Yo, a data scientist with a Ph.D. from UCLA. I study how people lear
 
 ::::: {.entry}
 ::: {.tag}
-Experiment
-:::
-::: {.what}
-### [Should we ship the email campaign?](https://yjeffrey77.github.io/email-campaign-project/)
-A randomized test on 64,000 customers. The answer: send the men's email to everyone, because fancy targeting adds no reliable profit.
-:::
-:::::
-
-::::: {.entry}
-::: {.tag}
 National data
 :::
 ::: {.what}
@@ -89,6 +79,16 @@ Prediction
 ::: {.what}
 ### [What predicts algebra readiness?](https://www.curriculumassociates.com/research-and-efficacy/predicting-algebra-readiness)
 Three years of math scores, followed across five groups of students. Every area of math turned out to matter, not only the ones that look like algebra.
+:::
+:::::
+
+::::: {.entry}
+::: {.tag}
+Experiment
+:::
+::: {.what}
+### [Should we ship the email campaign?](https://yjeffrey77.github.io/email-campaign-project/)
+A randomized test on 64,000 customers. The answer: send the men's email to everyone, because fancy targeting adds no reliable profit.
 :::
 :::::
 
